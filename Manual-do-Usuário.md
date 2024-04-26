@@ -1,4 +1,4 @@
-## VEDIT - Como utilizar
+## VEDIT - Como utilizar o script
 
 O primeiro passo para a utilização do VEDIT é a instalação do mesmo seguindo as etapas especificadas no 'Manual do Desenvolvedor'.
 
@@ -15,3 +15,11 @@ Após essa escolha, o processo de detecção irá começar, dependendo do comput
 Enquanto roda, no canto superior esquerdo mostrará uma contagem de quadros, que aumentará pra cada quadro analisado. No canto inferior esquerdo mostra a quantidade de navios detectados naquele frame. Através da imagem, caixas coloridas irão cobrir os navios detectados, junto da palavra 'boat' seguido de um número de 0.00 a 1.00, que representa a certeza de 0% a 100% da detecção. A detecção irá terminar quando o vídeo inserido terminar ou quando a tecla 'Q' do teclado for pressionada enquanto a detecção estiver em foco no sistema.
 
 *AVISO: O tamanho da janela de detecção será equivalente a resolução do vídeo inserido. Caso você insira um vídeo com resolução maior do que a do seu monitor, a detecção durante a execução não irá caber em seu monitor.*
+
+## Regras de Negócio
+
+* O VEDIT em seu atual estado deve ser capaz de detectar navios através de imagem, seja essa vinda de vídeo ou de uma stream.
+
+* O VEDIT no futuro deverá saber diferenciar e classificar diferentes tipos de navios com base em sua imagem, os tipos propostos para essa classificação sendo Cargo, Military, Carrier, Cruise e Tanker.
+
+* O VEDIT deverá ser capaz de realizar analise da imagem de uma transmissão ao receber um tipo específico de dado (seja esse AIS, de radar ou outro) e associar os dados recebidos a detecção realizada, e retornar essa associação.
