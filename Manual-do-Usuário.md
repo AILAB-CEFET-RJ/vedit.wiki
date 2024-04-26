@@ -1,1 +1,17 @@
-# VEDIT - Como utilizar
+## VEDIT - Como utilizar
+
+O primeiro passo para a utilização do VEDIT é a instalação do mesmo seguindo as etapas especificadas no 'Manual do Desenvolvedor'.
+
+Após instalado, é possível executar o script Python `ship_detect.py` em cmd ou terminal. O programa demorará alguns segundos para mostrar interatividade, neste período ele estará carregando o modelo responsável pela detecção. Caso seja a primeira vez rodando o programa, este antes irá baixar o modelo para pasta 'models'.
+
+Após o modelo carregar, você poderá inserir uma URL de um vídeo ou transmissão para funcionar com a detecção. Após inserido o link, aperte enter para prosseguir.
+
+*AVISO: Caso a url inserida seja inválida, o programa resultará em erro e ira parar sua execução*
+
+No próxima etapa, o programa perguntará se o usuário deseja capturar a detecção realizada como vídeo, pode-se responder apenas com 'sim' ou 'não', ou 's' ou 'n', por praticidade. Caso selecionado 'sim', um vídeo .mp4 será gravado para pasta 'rec' do projeto.
+
+Após essa escolha, o processo de detecção irá começar, dependendo do computador do usuário este processo pode demorar razoavelmente. Caso veja necessidade de tornar esse processo mais rápido, cheque o 'Manual do Desenvolvedor' para entender como trocar o modelo utilizado.
+
+Enquanto roda, no canto superior esquerdo mostrará uma contagem de quadros, que aumentará pra cada quadro analisado. No canto inferior esquerdo mostra a quantidade de navios detectados naquele frame. Através da imagem, caixas coloridas irão cobrir os navios detectados, junto da palavra 'boat' seguido de um número de 0.00 a 1.00, que representa a certeza de 0% a 100% da detecção. A detecção irá terminar quando o vídeo inserido terminar ou quando a tecla 'Q' do teclado for pressionada enquanto a detecção estiver em foco no sistema.
+
+*AVISO: O tamanho da janela de detecção será equivalente a resolução do vídeo inserido. Caso você insira um vídeo com resolução maior do que a do seu monitor, a detecção durante a execução não irá caber em seu monitor.*
