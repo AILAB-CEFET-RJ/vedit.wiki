@@ -81,9 +81,9 @@ from datetime import datetime
 O código suporta vários modelos do YOLOv8, que variam em precisão e performance. No nosso caso, foi utilizado o YOLOv8m.
 
 - `models/yolov8n.pt`: Modelo menos pesado/eficaz
-- `models/yolov8s.pt`
+- `models/yolov8s.pt`: Intermediário entre yolov8n e yolov8m
 - `models/yolov8m.pt`: Modelo padrão
-- `models/yolov8l.pt`
+- `models/yolov8l.pt`: Intermediário entre yolov8m e yolov8x
 - `models/yolov8x.pt`: Modelo mais pesado/eficaz
 
 #### Função `annotate_text`
