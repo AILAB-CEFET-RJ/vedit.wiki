@@ -137,11 +137,11 @@ O vídeo processado é exibido em tempo real, e se a gravação estiver ativada,
 
 ## Diagrama de Componentes
 
-No nosso caso, o diagrama de componentes é um pouco diferente, pois não existem muitos componentes e também não há a necessidade de desenvolvimento de um diagrama.
+No nosso caso, não existem muitos componentes e também não há a necessidade de desenvolvimento de um diagrama. Foi realizado, portanto, um diagrama simplificando mostrando alguns documentos e sua comunicação com o sistema.
 
-![Diagrama de Componentes](https://example.com/diagram.png)
+![Diagrama de Componentes](https://img001.prntscr.com/file/img001/YM7e8DmHR5q57OgySsvqUA.png)
 
-Este diagrama mostra os principais componentes como o script principal, VidGear, YOLO, OpenCV e o armazenamento local.
+
 
 ## Conclusão
 
