@@ -2,6 +2,8 @@
 
 Este guia fornece todas as instruções necessárias para configurar o ambiente de desenvolvimento e executar a aplicação de detecção de objetos com YOLO e VidGear diretamente na máquina local
 
+*AVISO: Atualmente o código principal da aplicação se encontra no branch `dev/ship-detection-initial`, este guia é com base neste*
+
 ## Pré-requisitos
 
 Antes de iniciar, É necessário que se tenha Python instalado e utilize um programa para rodar com êxito. No caso, foi utilizado o VSCode pela familiaridade com o projeto.
@@ -129,7 +131,7 @@ stream_url = input("Insira url do video/stream a ser analisado: ")
 Para executar o script, simplesmente execute o arquivo .py em um ambiente que suporte as bibliotecas necessárias:
 
 ```bash
-python nome_do_arquivo.py
+python ship_detect.py
 ```
 
 ### Saída
