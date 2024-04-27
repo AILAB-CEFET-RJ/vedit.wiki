@@ -2,7 +2,7 @@
 
 Este guia fornece todas as instruções necessárias para configurar o ambiente de desenvolvimento e executar a aplicação de detecção de objetos com YOLO e VidGear diretamente na máquina local
 
-*AVISO: Atualmente o código principal da aplicação se encontra no branch `dev/ship-detection-initial`, este guia é com base neste*
+*AVISO: Atualmente o código principal da aplicação se encontra no branch `dev/ship-detection-initial`, este guia é com base neste.*
 
 ## Pré-requisitos
 
