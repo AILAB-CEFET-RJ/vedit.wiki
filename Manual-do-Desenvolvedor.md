@@ -19,7 +19,8 @@ pip install opencv-python vidgear numpy torch torchvision
 
 ### Modelos YOLOv8
 
-Baixe os modelos pré-treinados do YOLOv8 necessários e coloque-os no diretório `models/`. No nosso caso, utilizaremos o Yolov8m.
+
+Atualmente, utilizamos o modelo 'Yolov8m' como o padrão para detecção de navios. Este será baixado para pasta `models/` durante a primeira execução do programa. Caso deseje trocar para um dos outros modelos padrão do YOLOV8, basta trocar o nome do modelo dentro da função `YOLO('models/yolov8m.pt')` para um dos outros modelos suportados. Caso deseje utilizar outros modelos compatíveis, baixe os modelos pré-treinados do YOLOv8 necessários e coloque-os no diretório `models/`. Em seguida, altere a função de carregamento `YOLO('models/yolov8m.pt')` para entrar de acordo com o modelo desejado.
 
 ## Configuração do Ambiente
 
