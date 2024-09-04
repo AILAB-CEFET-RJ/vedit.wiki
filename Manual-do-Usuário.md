@@ -20,7 +20,7 @@ Enquanto roda, no canto superior esquerdo mostrará uma contagem de quadros, que
 
 * O VEDIT em seu atual estado deve ser capaz de detectar navios através de imagem, seja essa vinda de vídeo ou de uma stream.
 
-* O VEDIT no futuro deverá saber diferenciar e classificar diferentes tipos de navios com base em sua imagem, os tipos propostos para essa classificação sendo Cargo, Military, Carrier, Cruise e Tanker.
+* O VEDIT identifica e classifica diferentes tipos de navios com base em sua imagem, os tipos propostos para essa classificação sendo Cargo, Military, Carrier, Cruise e Tanker.
 
 * O VEDIT deverá ser capaz de realizar analise da imagem de uma transmissão ao receber um tipo específico de dado (seja esse AIS, radar ou outro) associar os dados recebidos a detecção realizada, e retornar essa associação.
 
