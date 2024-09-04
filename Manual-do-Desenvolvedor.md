@@ -1,8 +1,6 @@
 # Guia de Instalação e Deploy 
 
-Este guia fornece todas as instruções necessárias para configurar o ambiente de desenvolvimento e executar a aplicação de detecção de objetos com YOLO e VidGear diretamente na máquina local
-
-*AVISO: Atualmente o código principal da aplicação se encontra no branch `dev/ship-detection-initial`, este guia é com base neste.*
+Este guia fornece todas as instruções necessárias para configurar o ambiente de desenvolvimento e executar a aplicação de detecção de objetos com YOLO e VidGear diretamente na máquina local.
 
 ## Pré-requisitos
 
@@ -19,8 +17,20 @@ Instale os seguintes pacotes via pip:
 pip install opencv-python vidgear numpy torch torchvision
 ```
 
-### Modelos YOLOv8
+ou utilize o arquivo `requirements.txt` para instalar as dependências:
 
+```bash
+pip install -r requirements.txt
+```
+
+## Modelos
+
+### Modelo personalizado
+
+Atualmente, o projeto utiliza o modelo `vedit-std_v1.2.pt` como padrão para realizar a detecção dos navios. Você pode encontra-lo para baixar [clicando aqui](https://www.dropbox.com/scl/fi/wm2m4e5d69ehef2d0svne/vedit-std_v1.2.pt?rlkey=6tgsgsnw8yxi18ipprnnb5ybi&e=1&st=0n7k7pms&dl=0). Para utiliza-lo, é necessário apenas mover o modelo para pasta `\models`. Tentar executar o script sem o modelo estar disponível resultara em erro.
+
+
+### Modelos YOLOv8
 
 Atualmente, utilizamos o modelo 'Yolov8m' como o padrão para detecção de navios. Este será baixado para pasta `models/` durante a primeira execução do programa. Caso deseje trocar para um dos outros modelos padrão do YOLOV8, basta trocar o nome do modelo dentro da função `YOLO('models/yolov8m.pt')` para um dos outros modelos suportados. Caso deseje utilizar outros modelos compatíveis, baixe os modelos pré-treinados do YOLOv8 necessários e coloque-os no diretório `models/`. Em seguida, altere a função de carregamento `YOLO('models/yolov8m.pt')` para entrar de acordo com o modelo desejado.
 
