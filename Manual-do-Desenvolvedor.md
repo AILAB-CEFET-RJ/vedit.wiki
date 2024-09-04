@@ -44,7 +44,7 @@ Organize sua estrutura de diretório da seguinte forma:
 ```
 seu_projeto/
 ├── models/
-│   └── yolov8m.pt
+│   └── vedit-std_v1.2.pt
 └── rec/
 ```
 
