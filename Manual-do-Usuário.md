@@ -16,6 +16,9 @@ Enquanto roda, no canto superior esquerdo mostrará uma contagem de quadros, que
 
 *AVISO: O tamanho da janela de detecção será equivalente a resolução do vídeo inserido. Caso você insira um vídeo com resolução maior do que a do seu monitor, a detecção durante a execução não irá caber em seu monitor.*
 
+## Perfis de Usuários
+
+O usuário é o próprio administrador/desenvolvedor, portanto, é desnecessário criar perfis distintos para cada usuário. Seguindo essa lógica, o usuário deverá realizar o que foi feito pelo manual do desenvolvedor.
 
 ## Regras de Negócio
 
