@@ -22,7 +22,7 @@ O usuário é o próprio administrador/desenvolvedor, portanto, é desnecessári
 
 ## Regras de Negócio
 
-* O VEDIT em seu atual estado deve ser capaz de detectar navios através de imagem, seja essa vinda de vídeo ou de uma stream.
+* O VEDIT em seu atual estado é capaz de detectar navios através de imagem, seja essa vinda de vídeo ou de uma stream.
 
 * O VEDIT identifica e classifica diferentes tipos de navios com base em sua imagem, os tipos propostos para essa classificação sendo Cargo, Military, Carrier, Cruise e Tanker.
 
@@ -30,4 +30,4 @@ O usuário é o próprio administrador/desenvolvedor, portanto, é desnecessári
 
 * A detecção deve identificar cada navio e atribuir uma pontuação de confiança (de 0% a 100%) à detecção.
 
-* O usuário deve ser capaz de iniciar o processo de detecção de um vídeo ou transmissão ao vivo.
+* O
