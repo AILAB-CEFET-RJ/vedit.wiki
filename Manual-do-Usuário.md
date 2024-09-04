@@ -12,7 +12,7 @@ No próxima etapa, o programa perguntará se o usuário deseja capturar a detec�
 
 Após essa escolha, o processo de detecção irá começar, dependendo do computador do usuário este processo pode demorar razoavelmente. Caso veja necessidade de tornar esse processo mais rápido, cheque o 'Manual do Desenvolvedor' para entender como trocar o modelo utilizado.
 
-Enquanto roda, no canto superior esquerdo mostrará uma contagem de quadros, que aumentará pra cada quadro analisado. No canto inferior esquerdo mostra a quantidade de navios detectados naquele frame. Através da imagem, caixas coloridas irão cobrir os navios detectados, ou seja, qual tipo de navio que é (Cargo, Military, Carrier, Cruise e Tanker) seguido de um número de 0.00 a 1.00, que representa a certeza de 0% a 100% da detecção. A detecção irá terminar quando o vídeo inserido terminar ou quando a tecla 'Q' do teclado for pressionada enquanto a detecção estiver em foco no sistema.
+Enquanto roda, no canto superior esquerdo mostrará uma contagem de quadros, que aumentará pra cada quadro analisado. No canto inferior esquerdo mostra a quantidade de navios detectados naquele frame. Através da imagem, caixas coloridas irão cobrir os navios detectados, ou seja, qual tipo de navio que é (Cargo, Military, Carrier, Cruise e Tanker) seguido de um número de 0.00 a 100.00, que representa a certeza de 0% a 100% da detecção. A detecção irá terminar quando o vídeo inserido terminar ou quando a tecla 'Q' do teclado for pressionada enquanto a detecção estiver em foco no sistema.
 
 *AVISO: O tamanho da janela de detecção será equivalente a resolução do vídeo inserido. Caso você insira um vídeo com resolução maior do que a do seu monitor, a detecção durante a execução não irá caber em seu monitor.*
 
