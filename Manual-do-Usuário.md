@@ -18,7 +18,7 @@ Enquanto roda, no canto superior esquerdo mostrará uma contagem de quadros, que
 
 ## Perfis de Usuários
 
-O usuário é o próprio administrador/desenvolvedor, portanto, é desnecessário criar perfis distintos para cada usuário. Seguindo essa lógica, o usuário deverá realizar o que foi feito pelo manual do desenvolvedor.
+Não existe diferença entre usuário e desenvolvedor durante a execução do projeto, portanto, é desnecessário criar perfis distintos para cada usuário. Seguindo essa lógica, o usuário deverá realizar o que foi feito pelo manual do desenvolvedor.
 
 ## Regras de Negócio
 
