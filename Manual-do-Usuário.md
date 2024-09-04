@@ -25,3 +25,5 @@ Enquanto roda, no canto superior esquerdo mostrará uma contagem de quadros, que
 * O VEDIT deverá ser capaz de realizar analise da imagem de uma transmissão ao receber um tipo específico de dado (seja esse AIS, radar ou outro) associar os dados recebidos a detecção realizada, e retornar essa associação.
 
 * A detecção deve identificar cada navio e atribuir uma pontuação de confiança (de 0% a 100%) à detecção.
+
+* O usuário deve ser capaz de iniciar o processo de detecção de um vídeo ou transmissão ao vivo.
