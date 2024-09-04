@@ -1,6 +1,6 @@
 # Guia de Instalação e Deploy 
 
-Este guia fornece todas as instruções necessárias para configurar o ambiente de desenvolvimento e executar a aplicação de detecção de objetos com o Vedit e VidGear diretamente na máquina local.
+Este guia fornece todas as instruções necessárias para configurar o ambiente de desenvolvimento e executar a aplicação de detecção de objetos com o YoLo e VidGear diretamente na máquina local.
 
 ## Pré-requisitos
 
