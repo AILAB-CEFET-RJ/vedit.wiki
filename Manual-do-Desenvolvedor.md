@@ -152,7 +152,7 @@ O vídeo processado é exibido em tempo real, e se a gravação estiver ativada,
 
 No nosso caso, não existem muitos componentes e também não há a necessidade de desenvolvimento de um diagrama. Foi realizado, portanto, um diagrama simplificando mostrando alguns documentos e sua comunicação com o sistema.
 
-![Diagrama de Componentes](https://prnt.sc/WDYF2AK_DNfO)
+![Diagrama de Componentes](https://imgur.com/XtMrW7o)
 
 
 
