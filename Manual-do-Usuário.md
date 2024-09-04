@@ -29,5 +29,3 @@ O usuário é o próprio administrador/desenvolvedor, portanto, é desnecessári
 * O VEDIT deverá ser capaz de realizar analise da imagem de uma transmissão ao receber um tipo específico de dado (seja esse AIS, radar ou outro) associar os dados recebidos a detecção realizada, e retornar essa associação.
 
 * A detecção deve identificar cada navio e atribuir uma pontuação de confiança (de 0% a 100%) à detecção.
-
-* O
