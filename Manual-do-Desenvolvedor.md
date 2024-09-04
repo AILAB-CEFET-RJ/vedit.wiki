@@ -119,13 +119,13 @@ def main():
 Para carregar um modelo diferente, substitua a linha de instância do modelo no início da função `main`:
 
 ```python
-model = YOLO('models/yolov8m.pt')  # Modelo médio
+model = YOLO('models/vedit-std_v1.2.pt')  # Modelo médio
 ```
 
 Para usar outro modelo, altere o caminho do arquivo:
 
 ```python
-model = YOLO('models/yolov8x.pt')  # Modelo mais pesado
+model = YOLO('models/meu_outro_modelo.pt')  # Modelo mais pesado
 ```
 
 ### Alterando a Fonte de Vídeo
